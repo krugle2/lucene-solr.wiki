@@ -2,6 +2,8 @@ This project is our clone of the lucene-solr project in GitHub.
 
 We use it to apply the XJoin patch. The result of this is in the `krugle/xjoin-5.3.2` branch.
 
+## Creating the project
+
 The steps I followed to create this were:
 
 1. `cd ~/git`
@@ -14,4 +16,9 @@ The steps I followed to create this were:
 1. `git commit -am "Apply XJoin patch"`
 1. `git push origin krugle/xjoin-5.3.2`
 
-At this point you can run `ant jar`, and it will build everything, including the `solr/build/contrib/solr-xjoin/solr-xjoin-5.3.2-SNAPSHOT.jar`.
+## Building & Installing
+
+You need to do this to get the xjoin jar and pom into your local Maven repo, before building the Krugle Solr project.
+
+1. `ant get-maven-poms`
+1. `ant generate-maven-artifacts`
