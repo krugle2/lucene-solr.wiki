@@ -1,6 +1,8 @@
 This project is our clone of the lucene-solr project in GitHub.
 
-We use it to apply the XJoin patch. The steps I followed for this were:
+We use it to apply the XJoin patch. The result of this is in the `krugle/xjoin-5.3.2` branch.
+
+The steps I followed to create this were:
 
 1. `cd ~/git`
 1. `git clone https://github.com/krugle2/lucene-solr.git lucene-solr-xjoin`
